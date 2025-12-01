@@ -1,0 +1,4 @@
+# sample inputs (not used by this game)
+
+# Example: spawn-wave parameters
+3 5 2
